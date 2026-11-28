@@ -49,8 +49,6 @@ Key Learning Outcomes
 Conclusion
 
 This project demonstrates practical AWS networking and infrastructure deployment skills, with a focus on security, scalability, and availability.
+
 AWS Architecture Diagram
 
-The following diagram illustrates the proposed AWS Three-Tier Web Architecture across three Availability Zones.
-
-"AWS Three-Tier Architecture" (three%20tire%20web%20architecture.jpeg)
