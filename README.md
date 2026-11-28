@@ -52,3 +52,26 @@ This project demonstrates practical AWS networking and infrastructure deployment
 
 AWS Architecture Diagram
 ![AWS Three Tier Architecture](./three%20tire%20web%20architecture.jpeg)
+
+Project Documentation
+
+- "Implementation Steps" (documentation/implementation-steps.md)
+- "Security and Testing" (documentation/security-and-testing.md)
+- "Architecture Diagram" (three%20tire%20web%20architecture.jpeg)
+
+Skills Demonstrated
+
+- Amazon VPC
+- Public and Private Subnets
+- Amazon EC2
+- Application Load Balancer
+- Internet Gateway
+- NAT Gateway
+- AWS Security Groups
+- AWS Networking
+
+Author
+
+Gogula Nanda Kumar
+
+GitHub: https://github.com/nanda-2002
