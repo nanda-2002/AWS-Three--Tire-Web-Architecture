@@ -51,4 +51,4 @@ Conclusion
 This project demonstrates practical AWS networking and infrastructure deployment skills, with a focus on security, scalability, and availability.
 
 AWS Architecture Diagram
-
+![AWS Three Tier Architecture](./three%20tire%20web%20architecture.jpeg)
